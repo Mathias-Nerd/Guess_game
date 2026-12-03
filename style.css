@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  text-align: center;
+  background-color: #333;
+  padding: 50px;
+}
+
+body {
+  font-family: "Press Start 2P", sans-serif;
+  background-color: #222;
+  color: #eee;
+}
+
+.below-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn {
+  padding: 10px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  padding: 50px;
+}
+
+.mark {
+  display: inline;
+  font-size: 5rem;
+  color: #222;
+  background-color: #eee;
+  padding: 20px 40px;
+  margin-bottom: 30px;
+}
+
+.qMark {
+  margin-bottom: 60px;
+}
+
+.boxes {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.box {
+  background-color: #333;
+  width: 40%;
+  padding: 10px;
+  height: 150px;
+}
+
+.box input {
+  width: 50%;
+  padding: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.box1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.box2 {
+  display: flex;
+  flex-direction: column;
+}
+
+.box2 p {
+  margin: 10px;
+}
